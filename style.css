@@ -1,0 +1,84 @@
+body{
+    background: linear-gradient(to right, lightblue, beige, lightblue);
+}
+
+h1{
+    text-align: center;
+    color: white;
+    font-family: Poppins ;
+    text-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.todoList{
+    text-align: center;
+    background-color: rgb(145, 194, 194);
+    padding: 5px;
+    border-radius: 20px;
+    box-shadow: 0 20px 10px rgba(0, 0, 0, 0.1);
+    width: 700px;
+    margin: 15px auto;
+}
+
+#taskInput{
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    border-color: orange;
+    border-radius: 10px;
+    box-shadow: 0 2px 2px rgb(146, 139, 139);
+}
+
+button{
+    margin: 10px;
+}
+
+#Kirim{
+    border: 2px solid darkorange;
+    border-radius: 10px;
+    padding: 10px 50px;
+    font-family: Poppins;
+    font-weight: bold;
+    font-size: 15px;
+    color:  rgb(145, 194, 194);
+    box-shadow: 0 1px 8px rgb(160, 147, 147);
+}
+
+#Kirim:hover{
+    color: white;
+}
+
+button:hover{
+    background-color: orange;
+    color: white;
+    border: 2px solid darkorange;
+}
+
+#taskInput:hover{
+    border: 1px solid black;
+}
+
+#taskList{
+    border-radius: 8px;
+    margin: 10px 5px;
+    word-break: break-all;
+}
+
+#taskList li{
+    background-color:  beige;
+    border-radius: 10px;
+    margin: 10px 5px;
+    font-family: poppins;
+    font-size: small;
+    color: black;
+}
+
+#taskList li.completed{
+    color:  rgb(145, 194, 194);
+    text-decoration: line-through;
+}
+
+#taskList li:hover{
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
